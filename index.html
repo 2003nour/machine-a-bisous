@@ -297,7 +297,7 @@ html.apercu .machine{width:370px}
         <p class="t-report" id="t-report" hidden><span class="nom">Report de l’ancien ticket</span><span class="pt"></span><span class="prix"></span></p>
         <hr>
         <p class="t-total"><span>TOTAL DÛ</span><span id="t-total">0 BISOU</span></p>
-        <p class="t-capsules">Capsules ouvertes : <span id="t-compte">0 / 8</span></p>
+        <p class="t-capsules">Capsules ouvertes : <span id="t-compte">0 / 10</span></p>
         <p class="t-petit">Paiement en personne uniquement.<br>Pas de chèque, pas de virement.<br>Intérêts de retard : 1 bisou par jour.</p>
         <p class="t-merci">Merci de ta visite. Reviens vite.</p>
         <svg class="code" id="code" aria-hidden="true"></svg>
@@ -383,6 +383,10 @@ const MOTS = [
     envoi: "J’utilise mon bon : on se fait un tacos ?" },
   { id: "ecran", type: "raison", c: "bleu", court: "Ton nom sur mon écran",
     texte: "Quand ton nom s’affiche sur mon téléphone, je souris. À chaque fois." },
+  { id: "appels", type: "raison", c: "vert", court: "Nos appels le soir",
+    texte: "J’adore nos appels le soir." },
+  { id: "noam", type: "reve", c: "bleu", court: "Noam",
+    texte: "J’espère que Noam sera notre premier enfant." },
   { id: "rire", type: "raison", c: "rose", court: "Ton rire",
     texte: "Ton rire. Je suis prêt à faire toutes les blagues nulles du monde pour l’entendre." },
   { id: "fachee", type: "fait", c: "jaune", court: "Fait scientifique",
@@ -398,6 +402,7 @@ const TYPES = {
   fait:    { etiquette: "Fait scientifique",  pied: "Source : moi. Je t’ai bien observée." },
   alerte:  { etiquette: "Alerte",             pied: "Niveau de danger : mignon." },
   talkie:  { etiquette: "Talkie-walkie",      pied: "Fréquence : toi et moi." },
+  reve:    { etiquette: "Mon rêve",           pied: "Un jour, toi et moi." },
   jackpot: { etiquette: "Gros lot",           pied: "Livraison immédiate. Retour impossible." },
 };
 // Les couleurs des ampoules de Noël
