@@ -338,7 +338,7 @@ html.apercu .machine{width:370px}
         <p class="t-report" id="t-report" hidden><span class="nom">Report de l’ancien ticket</span><span class="pt"></span><span class="prix"></span></p>
         <hr>
         <p class="t-total"><span>TOTAL DÛ</span><span id="t-total">0 BISOU</span></p>
-        <p class="t-capsules">Capsules ouvertes : <span id="t-compte">0 / 12</span></p>
+        <p class="t-capsules">Capsules ouvertes : <span id="t-compte">0 / 11</span></p>
         <p class="t-petit">Paiement en personne uniquement.<br>Pas de chèque, pas de virement.<br>Intérêts de retard : 1 bisou par jour.</p>
         <p class="t-merci">Merci de ta visite. Reviens vite.</p>
         <svg class="code" id="code" aria-hidden="true"></svg>
@@ -453,11 +453,8 @@ const pause = ms => new Promise(r => setTimeout(r, ms));
 /* ================= Ce qu'il y a dans les capsules ================= */
 const MOTS = [
   { id: "calin", type: "bon", c: "rouge", court: "Câlin de 10 minutes",
-    texte: "Un câlin de dix minutes. Minimum. Téléphones interdits.",
-    envoi: "J’utilise mon bon : un câlin de dix minutes. Minimum. Téléphones interdits." },
-  { id: "gaufres", type: "bon", c: "jaune", court: "Petit-déj gaufres",
-    texte: "Un petit-déj de gaufres, comme Onze. Sauf que toi, je te les apporte au lit.",
-    envoi: "J’utilise mon bon gaufres. Au lit, on avait dit." },
+    texte: "Un câlin de dix minutes. Minimum.",
+    envoi: "J’utilise mon bon : un câlin de dix minutes. Minimum." },
   { id: "dispute", type: "bon", c: "vert", court: "Gagner une dispute",
     texte: "Gagner une dispute. Une seule, alors choisis-la bien.",
     envoi: "J’utilise mon bon « gagner une dispute ». J’ai gagné. Désolée." },
@@ -472,7 +469,7 @@ const MOTS = [
     texte: "Ton rire. Je suis prêt à faire toutes les blagues nulles du monde pour l’entendre." },
   { id: "amis", type: "raison", c: "vert", court: "Les amis ne mentent pas",
     texte: "Les amis ne mentent pas. Alors je te le dis sans mentir : t’es la plus belle." },
-  { id: "fachee", type: "fait", c: "bleu", court: "Fait scientifique",
+  { id: "fachee", type: "fait", c: "jaune", court: "Fait scientifique",
     texte: "T’es encore plus belle quand tu fais semblant d’être fâchée. C’est prouvé, désolé." },
   { id: "demo", type: "alerte", c: "orange", court: "Alerte Démogorgon",
     texte: "Un Démogorgon rôde près de chez toi. Il veut juste un câlin. C’est moi, le Démogorgon." },
