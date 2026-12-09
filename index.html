@@ -156,51 +156,10 @@ main{max-width:440px;margin:0 auto;padding:0 16px 24px}
 .neuve{animation:imprime .5s steps(6) both}
 @keyframes imprime{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 
-/* ---------- L'interro ---------- */
-.interro{margin-top:62px;text-align:center}
-.chapeau{margin:10px 0 22px;color:var(--creme-douce);text-wrap:balance}
-.carte{position:relative;overflow:hidden;margin:0 0 24px;padding:18px 16px;background:linear-gradient(180deg,#121630,#0b0e1d);border:1.5px solid rgba(255,45,56,.75);border-radius:18px;box-shadow:0 0 16px rgba(255,45,56,.22),inset 0 0 18px rgba(255,45,56,.1)}
-.apparait{animation:apparait .55s cubic-bezier(.2,1.5,.4,1) both}
-@keyframes apparait{from{opacity:0;transform:translateY(24px) scale(.94)}}
-.num{margin:0;font:700 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
-.carte h3{margin:6px 0 16px;font:600 24px/1.2 var(--texte);text-wrap:balance}
-.choix{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.rep.juste{border-color:var(--vert);box-shadow:0 0 12px rgba(61,220,132,.6),inset 0 0 10px rgba(61,220,132,.45)}
-.rep.juste::after{content:" ✓"}
-.rep.retourne{animation:retourne .5s ease-in-out}
-@keyframes retourne{50%{transform:rotateY(90deg) scale(1.1)}}
-.retour{min-height:1.2em;margin:14px 0 0;font:700 27px/1.15 var(--main);color:var(--rouge-clair);text-wrap:balance}
-.valeur{margin:0;font:900 46px/1 var(--titre);color:transparent;-webkit-text-stroke:1.2px var(--rouge);filter:drop-shadow(0 0 3px rgba(255,45,56,.9)) drop-shadow(0 0 10px rgba(255,20,30,.5))}
-.valeur small{font-size:26px}
-.jauge{position:relative;height:60px;margin:8px 22px 0;touch-action:pan-y;cursor:pointer;outline:none}
-.jauge:focus-visible .curseur{outline:2px dashed var(--creme);outline-offset:3px;border-radius:50%}
-.piste{position:absolute;left:0;right:0;top:50%;height:22px;margin-top:-11px;border:1.5px solid var(--rouge);border-radius:999px;background:rgba(255,45,56,.08);box-shadow:0 0 10px var(--rouge-lueur)}
-.rempli{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:999px;background:repeating-linear-gradient(-45deg,#ff2d38 0 9px,#c3101e 9px 18px);box-shadow:0 0 12px rgba(255,45,56,.8)}
-.curseur{position:absolute;top:50%;left:0;width:48px;height:48px;margin:-26px 0 0 -24px;pointer-events:none}
-.curseur svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 6px rgba(255,45,56,.9))}
-.curseur path{fill:#ff2d38;stroke:var(--creme);stroke-width:1.4;stroke-linejoin:round}
-.bornes{display:flex;justify-content:space-between;margin:0 14px;font:700 15px var(--mono);color:var(--gris)}
-.bornes span{display:inline-block}
-.aide{margin:6px 0 0;font-size:15px;color:var(--gris)}
-.casse .aide{visibility:hidden}
-.casse .bornes .cent{animation:tombe 1.1s cubic-bezier(.4,0,.9,.6) forwards}
-@keyframes tombe{to{transform:translate(26px,170px) rotate(200deg);opacity:0}}
-.casse .rempli{width:420%!important;transition:width 1.4s cubic-bezier(.55,0,.85,.4)}
-.casse .curseur{left:420%!important;transition:left 1.4s cubic-bezier(.55,0,.85,.4)}
-.casse .piste{animation:tremble .1s 8 alternate}
-@keyframes tremble{to{transform:translateX(3px) rotate(.7deg)}}
-.zone-oui-non{position:relative;height:210px}
-.zone-oui-non .btn{position:absolute;top:50%;transform:translate(-50%,-50%) scale(var(--g,1));white-space:nowrap}
-.zone-oui-non .btn:active{transform:translate(-50%,-50%) scale(calc(var(--g,1) * .95))}
-#oui{left:30%;transition:transform .3s cubic-bezier(.2,1.6,.4,1),box-shadow .2s}
-#non{left:70%;transition:left .22s ease-out,top .22s ease-out,border-color .2s,box-shadow .2s}
-.fini #non{opacity:0;pointer-events:none;transition:opacity .3s}
-.fini #oui{pointer-events:none}
-
 /* ---------- La fin : le mur aux lettres ---------- */
-.fin{text-align:center;margin-top:10px}
+.fin{text-align:center;margin-top:62px}
 .fin .neon-titre{font-size:34px}
-.fin-voir{margin:10px 0 14px;color:var(--creme-douce)}
+.fin .neon-titre{margin-bottom:16px}
 .mur{position:relative;margin:0 -16px;padding:20px 6px 16px;overflow:hidden;background-color:#b49d72;
   background-image:radial-gradient(circle at 25% 25%,#8b3f35 2.6px,transparent 3.2px),radial-gradient(circle at 25% 25%,#d9c79f 7px,transparent 7.6px),
     radial-gradient(circle at 75% 75%,#5f6e44 2.4px,transparent 3px),radial-gradient(circle at 75% 75%,#cdb98f 6px,transparent 6.6px),
@@ -279,7 +238,7 @@ main{max-width:440px;margin:0 auto;padding:0 16px 24px}
 
 /* ---------- L'image d'aperçu du lien (1200 x 630) ---------- */
 html.apercu body{width:1200px;height:630px;overflow:hidden}
-html.apercu .son,html.apercu .chanson,html.apercu .chanson-mot,html.apercu .caisse,html.apercu .interro,html.apercu .fin,html.apercu .pied,html.apercu .consigne,html.apercu .regle,html.apercu .spores{display:none!important}
+html.apercu .son,html.apercu .chanson,html.apercu .chanson-mot,html.apercu .caisse,html.apercu .fin,html.apercu .pied,html.apercu .consigne,html.apercu .regle,html.apercu .spores{display:none!important}
 html.apercu .enseigne{position:absolute;left:40px;top:150px;width:660px;padding:0}
 html.apercu .pour{font-size:58px}
 html.apercu .logo{animation:none;margin-top:26px}
@@ -347,47 +306,8 @@ html.apercu .machine{width:370px}
       <p class="t-astuce">Touche une ligne du ticket pour relire sa capsule.</p>
     </section>
 
-    <section class="interro" aria-labelledby="interro-titre">
-      <h2 class="neon-titre" id="interro-titre">Interro surprise</h2>
-      <p class="chapeau">Trois questions. Que des bonnes réponses, t’inquiète.</p>
-
-      <article class="carte" id="q1">
-        <p class="num">Question 1 / 3</p>
-        <h3>Qui est l’amour de ta vie ?</h3>
-        <div class="choix">
-          <button type="button" class="rep">Nour</button>
-          <button type="button" class="rep" data-piege>Steve Harrington</button>
-        </div>
-        <p class="retour" aria-live="polite"></p>
-      </article>
-
-      <article class="carte" id="q2" hidden>
-        <p class="num">Question 2 / 3</p>
-        <h3>Tu m’aimes à combien ?</h3>
-        <p class="valeur" aria-hidden="true"><span id="pourcent">0</span><small> %</small></p>
-        <div class="jauge" id="jauge" role="slider" tabindex="0" aria-label="Tu m’aimes à combien ?" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 %">
-          <div class="piste"><div class="rempli" id="rempli"></div></div>
-          <div class="curseur" id="curseur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3 14.6 3 8.9C3 6 5.2 4 7.7 4c1.9 0 3.4 1.1 4.3 2.6C12.9 5.1 14.4 4 16.3 4 18.8 4 21 6 21 8.9c0 5.7-9 11.6-9 11.6z"/></svg></div>
-        </div>
-        <div class="bornes" aria-hidden="true"><span>0</span><span class="cent">100</span></div>
-        <p class="aide">Fais glisser le cœur.</p>
-        <p class="retour" aria-live="polite"></p>
-      </article>
-
-      <article class="carte" id="q3" hidden>
-        <p class="num">Question 3 / 3</p>
-        <h3>Dernière question : tu m’aimes ?</h3>
-        <div class="zone-oui-non" id="zone-oui-non">
-          <button type="button" class="btn vert" id="oui">Oui</button>
-          <button type="button" class="btn" id="non">Non</button>
-        </div>
-        <p class="retour" aria-live="polite"></p>
-      </article>
-    </section>
-
-    <section class="fin" id="fin" hidden>
-      <h2 class="neon-titre">Je le savais.</h2>
-      <p class="fin-voir">Regarde le mur.</p>
+    <section class="fin" id="fin">
+      <h2 class="neon-titre">Regarde le mur</h2>
       <div class="mur" id="mur" role="group" aria-label="Le mur aux lettres">
         <div class="mur-lettres" id="mur-lettres"><svg class="mur-fil" aria-hidden="true"><path id="mur-fil"/></svg></div>
       </div>
@@ -1087,135 +1007,7 @@ async function partager(texte) {
   catch (e) { toast(texte); }
 }
 
-/* ================= L'interro surprise ================= */
-const q1 = $("#q1"), q2 = $("#q2"), q3 = $("#q3"), fin = $("#fin");
-function retour(q, txt) { q.querySelector(".retour").textContent = fr(txt); }
-function montrerQ(q) {
-  if (!q.hidden) return;
-  q.hidden = false; q.classList.add("apparait");
-  setTimeout(() => { const r = q.getBoundingClientRect(); if (r.bottom > innerHeight - 20) q.scrollIntoView({ behavior: CALME ? "auto" : "smooth", block: "center" }); }, 150);
-}
-// Question 1 : l'autre réponse devient « Nour »
-q1.addEventListener("click", e => {
-  const b = e.target.closest(".rep"); if (!b || q1.dataset.fini) return;
-  if ("piege" in b.dataset) {
-    delete b.dataset.piege; b.classList.add("retourne"); Son.boing();
-    setTimeout(() => { b.textContent = "Nour"; }, 250);
-    setTimeout(() => b.classList.remove("retourne"), 520);
-    retour(q1, "Bien essayé : même Steve, c’est Nour.");
-    return;
-  }
-  q1.dataset.fini = "1"; b.classList.add("juste"); Son.juste();
-  const r = b.getBoundingClientRect(); confettis(22, r.left + r.width / 2, r.top + r.height / 2, .6);
-  retour(q1, "Bonne réponse. Évidemment.");
-  setTimeout(() => montrerQ(q2), 900);
-});
-// Question 2 : la jauge déborde toujours
-const jauge = $("#jauge"), piste = jauge.querySelector(".piste"), rempli = $("#rempli"), curseur = $("#curseur"), pourcent = $("#pourcent");
-let valeur = 0, glisse = null, casse = false, auto = 0;
-function poser(v) {
-  valeur = Math.max(0, Math.min(100, v));
-  rempli.style.width = valeur + "%"; curseur.style.left = valeur + "%";
-  pourcent.textContent = Math.round(valeur);
-  jauge.setAttribute("aria-valuenow", Math.round(valeur)); jauge.setAttribute("aria-valuetext", Math.round(valeur) + " %");
-}
-function depuis(e) {
-  const r = piste.getBoundingClientRect(); poser((e.clientX - r.left) / r.width * 100);
-  if (valeur >= 99.5) { glisse = null; deborder(true); }
-}
-jauge.addEventListener("pointerdown", e => {
-  if (casse || auto) return;
-  glisse = { id: e.pointerId, x: e.clientX, engage: e.pointerType === "mouse" };
-  try { jauge.setPointerCapture(e.pointerId); } catch (x) {}
-  if (glisse.engage) depuis(e);
-});
-jauge.addEventListener("pointermove", e => {
-  if (!glisse || e.pointerId !== glisse.id) return;
-  if (!glisse.engage && Math.abs(e.clientX - glisse.x) > 6) glisse.engage = true;
-  if (glisse.engage) depuis(e);
-});
-jauge.addEventListener("pointerup", e => {
-  if (!glisse || e.pointerId !== glisse.id) return;
-  const g = glisse; glisse = null; if (!g.engage) depuis(e); relacher();
-});
-jauge.addEventListener("pointercancel", e => {
-  if (!glisse || e.pointerId !== glisse.id) return;
-  const g = glisse; glisse = null; if (g.engage) relacher();
-});
-jauge.addEventListener("keydown", e => {
-  if (casse || auto) return;
-  const p = { ArrowRight: 10, ArrowUp: 10, ArrowLeft: -10, ArrowDown: -10, PageUp: 25, PageDown: -25 }[e.key];
-  if (p) { e.preventDefault(); poser(valeur + p); if (valeur >= 100) deborder(true); }
-  else if (e.key === "End") { e.preventDefault(); poser(100); deborder(true); }
-  else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); relacher(); }
-});
-function relacher() {
-  if (casse || auto) return;
-  if (valeur >= 99.5) return deborder(true);
-  if (valeur < 2) return;
-  retour(q2, "Seulement " + Math.round(valeur) + " % ? Je vais faire comme si j’avais rien vu…");
-  auto = setTimeout(() => {
-    const v0 = valeur, t0 = performance.now();
-    (function f(now) {
-      const k = Math.min(1, (now - t0) / 900), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-      poser(v0 + (100 - v0) * e);
-      if (k < 1) requestAnimationFrame(f); else deborder(false);
-    })(t0);
-  }, 1400);
-}
-function deborder(elle) {
-  if (casse) return; casse = true;
-  q2.classList.add("casse"); Son.crac();
-  const t0 = performance.now(), etapes = [100, 101, 103, 110, 125, 150, 200, 300, 500, 999];
-  (function compte(now) {
-    const k = (now - t0) / 1300;
-    if (k < 1) { pourcent.textContent = etapes[Math.min(etapes.length - 1, Math.floor(k * etapes.length))]; requestAnimationFrame(compte); }
-    else { pourcent.textContent = "∞"; jauge.setAttribute("aria-valuetext", "l’infini"); Son.boing(); }
-  })(t0);
-  retour(q2, elle ? "Ah. Ça déborde. Moi c’est pareil, depuis le début." : "Voilà. Ça, c’est la bonne réponse.");
-  setTimeout(() => montrerQ(q3), 1900);
-}
-// Question 3 : le « Non » s'enfuit
-const zone = $("#zone-oui-non"), oui = $("#oui"), non = $("#non");
-const NON = ["Non", "Sûre ?", "Sûre sûre ?", "Réfléchis bien", "Allez…", "Je vais pleurer", "D’accord : oui"];
-let fuites = 0, derniereFuite = 0, dit = false;
-const vaincu = () => fuites >= NON.length - 1;
-function fuir(px, py) {
-  if (vaincu() || dit) return;
-  fuites++; derniereFuite = performance.now();
-  non.textContent = fr(NON[fuites]);
-  const g = 1 + fuites * .09; oui.style.setProperty("--g", g.toFixed(2));
-  if (vaincu()) { non.classList.add("vert"); Son.juste(); } else Son.boing();
-  const zw = zone.clientWidth, zh = zone.clientHeight, w = non.offsetWidth, h = non.offsetHeight;
-  const ow = oui.offsetWidth * g / 2 + 12, oh = oui.offsetHeight * g / 2 + 12, ox = oui.offsetLeft, oy = oui.offsetTop;
-  const zr = zone.getBoundingClientRect(), fx0 = px == null ? null : px - zr.left, fy0 = py == null ? null : py - zr.top;
-  const cand = [];
-  for (let i = 0; i < 60; i++) {
-    const x = 8 + w / 2 + Math.random() * Math.max(0, zw - w - 16), y = 8 + h / 2 + Math.random() * Math.max(0, zh - h - 16);
-    if (Math.abs(x - ox) < ow + w / 2 && Math.abs(y - oy) < oh + h / 2) continue;
-    cand.push({ x, y, d: fx0 == null ? 999 : Math.hypot(x - fx0, y - fy0) });
-  }
-  if (!cand.length) return;
-  const loin = cand.filter(c => c.d > 110);
-  const c = loin.length ? loin[Math.floor(Math.random() * loin.length)] : cand.sort((a, b) => b.d - a.d)[0];
-  non.style.left = c.x + "px"; non.style.top = c.y + "px";
-}
-non.addEventListener("pointerdown", e => { if (vaincu()) return; e.preventDefault(); fuir(e.clientX, e.clientY); });
-non.addEventListener("pointerenter", e => { if (e.pointerType === "mouse" && !vaincu()) fuir(e.clientX, e.clientY); });
-non.addEventListener("touchstart", e => { if (!vaincu() && e.cancelable) e.preventDefault(); }, { passive: false });
-non.addEventListener("click", e => { if (vaincu()) direOui(non); else { e.preventDefault(); fuir(null, null); } });
-oui.addEventListener("click", () => { if (performance.now() - derniereFuite < 450) return; direOui(oui); });
-function direOui(b) {
-  if (dit) return; dit = true;
-  b.classList.add("juste"); q3.classList.add("fini");
-  Son.fanfare();
-  const r = b.getBoundingClientRect(); confettis(150, r.left + r.width / 2, r.top + r.height / 2, 1.25);
-  retour(q3, "Bonne réponse. La seule, d’ailleurs.");
-  majFin(); fin.hidden = false; fin.classList.add("apparait");
-  requestAnimationFrame(tracerFil);
-  setTimeout(() => { fin.scrollIntoView({ behavior: CALME ? "auto" : "smooth", block: "start" }); }, 1300);
-  setTimeout(seance, 2300);
-}
+const fin = $("#fin");
 const btEnvoyer = $("#envoyer");
 function majFin() {
   const n = memoire.dette, p = $("#rappel-texte");
@@ -1401,6 +1193,11 @@ for (const id of memoire.pris) ajouterLigne(MOTS.find(m => m.id === id), false);
 remplir(false);
 etat = caps.length ? "pret" : "vide";
 majTicket(); majConsigne(); codeBarres(); construireMur(); guirlande();
+majFin();
+if (window.IntersectionObserver) {
+  const vueMur = new IntersectionObserver(es => { if (es[es.length - 1].isIntersecting) { vueMur.disconnect(); tracerFil(); seance(); } }, { threshold: .6 });
+  vueMur.observe(mur);
+} else setTimeout(seance, 1500);
 taille();
 if (window.ResizeObserver) {
   new ResizeObserver(taille).observe(machineEl);
